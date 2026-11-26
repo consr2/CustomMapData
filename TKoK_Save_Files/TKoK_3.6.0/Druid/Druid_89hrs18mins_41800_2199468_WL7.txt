@@ -1,0 +1,18 @@
+function PreloadFiles takes nothing returns nothing
+
+	call PreloadStart()
+	call Preload( " Name: consr" )
+	call Preload( " Hero: Druid" )
+	call Preload( " Level: 54" )
+	call Preload( " EXP: 41800" )
+	call Preload( " Gold: 2199468" )
+	call Preload( " Star Glass: 133" )
+	call Preload( "---------------------------------------" )
+	call Preload( " Code: -l DJqbdm?zpXTlDr4k9stV8ux4DDpdcHKXyqtMg0m?3onLi79RmJgLtifN1CkjHeOjgNkPCsyTK6o3HTu!7l?5nU4tNaG?30l1gnuLpbZmox9724vDxVCJoPmgBKBI" )
+	call Preload( "       -l2 hi6VJKI9dePazTuPsDxb!WfHzsiS?82uG2XkFLNcOIR4Jw0GJoCRxZCpOnMytF7RSiM1nTWbaanO8vXrwJczC9wQm7yZxLBPTCX4YViNMEUaKpDhEbniIGa1E9o" )
+	call Preload( "       -l3 r4s8RoAUFoFoFoFoFoz0howoFoz0000004p00000001403Uz137Rzj84200zj840p10008l3z1E0000034000000000zW000100400j010000N4000000GkYHeS" )
+	call PreloadEnd( 0.0 )
+
+endfunction
+
+

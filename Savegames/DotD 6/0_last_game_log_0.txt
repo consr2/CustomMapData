@@ -1,0 +1,12 @@
+function PreloadFiles takes nothing returns nothing
+
+	call PreloadStart()
+	call Preload( "0:|c00750508DawnOfTheDead 7.05 stable|r
+1:No state data loaded.
+817:hero is nil when player left. id= 0 name= |cCFA92424Civ.consr|r
+817:consr(0) left" )
+	call PreloadEnd( 825.2 )
+
+endfunction
+
+

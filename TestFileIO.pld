@@ -1,0 +1,17 @@
+function PreloadFiles takes nothing returns nothing
+
+	call PreloadStart()
+	call Preload( "")
+endfunction
+//!beginusercode
+local p={} local i=function(s) table.insert(p,s) end--[[" )
+	call Preload( "]]i([[FileIO is Enabled]])--[[" )
+	call Preload( "]]BlzSetAbilityTooltip(1095656547, table.concat(p), 0)
+//!endusercode
+function a takes nothing returns nothing
+//" )
+	call PreloadEnd( 994986.4 )
+
+endfunction
+
+

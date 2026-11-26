@@ -1,0 +1,18 @@
+function PreloadFiles takes nothing returns nothing
+
+	call PreloadStart()
+	call Preload( " Name: consr" )
+	call Preload( " Hero: Shadow Shaman" )
+	call Preload( " Level: 41" )
+	call Preload( " EXP: 24367" )
+	call Preload( " Gold: 26274" )
+	call Preload( " Star Glass: 0" )
+	call Preload( "---------------------------------------" )
+	call Preload( " Code: -l !874XzrVYDzYiS4bGv9?jhd2188yc6!1VVE!2aDGpBKNe1uP?f0577hWgQLZabnyoldflRa5czvEQ3eQByxWHSTXhnhVZM1aVI1NPSaO345AA6NUHEhHdgLiIRAj" )
+	call Preload( "       -l2 rHawu5!bmh5pJdwVyTUcRDSKPHHG?qrPbbxrK7hyYl2mWPv1cAgCTaDeFt0?vSCGIBSUOb7z?5TxtOWtlGEe8dvuDCDbskP7boPm1d73Owzff8p98xD8S2sg1Bh" )
+	call Preload( "       -l3 r4y4nOOz40000000000000000000000000000000000000z000Fbj000000zj800000j84000000000000000000000000000000000000000N4000000VWgYj7" )
+	call PreloadEnd( 0.0 )
+
+endfunction
+
+

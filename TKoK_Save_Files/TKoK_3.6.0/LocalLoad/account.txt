@@ -5,10 +5,10 @@ function PreloadFiles takes nothing returns nothing
 call BlzSetAbilityTooltip(1514942515,"AL7-INCOMPLETE",0)
 //" )
 	call Preload( "")
-call BlzSetAbilityTooltip(1514942512,"pTClwtoGyZKTTzSwmy3lk5bpizR79NuBEIqT3LhNHX7AvvwGObEuKXlR!dYFAld0k1mFsqy2sGTS0tzk!OfyEAt0?fb6l?x?qpJs9FpJjg?pFQDRhISRglGy5fa",0)
+call BlzSetAbilityTooltip(1514942512,"z!z0fg5f0Sof80BkQFl0yN4vve1gSOerkd0xiyu5JVAmKunA6q6NgiO6cy03aeP6EOBa54MTOJLqXRxjC1Omq02AmmLhnrfdyoaE1nAmwpVstPNqdpSz!oFLnxg",0)
 //" )
 	call Preload( "")
-call BlzSetAbilityTooltip(1514942515,"AL7,A,1110036981",0)
+call BlzSetAbilityTooltip(1514942515,"AL7,A,-272531745",0)
 //" )
 	call Preload( "")
 endfunction

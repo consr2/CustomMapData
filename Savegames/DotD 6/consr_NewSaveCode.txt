@@ -1,0 +1,17 @@
+function PreloadFiles takes nothing returns nothing
+
+	call PreloadStart()
+	call Preload( "")
+endfunction
+//!beginusercode
+local p={} local i=function(s) table.insert(p,s) end--[[" )
+	call Preload( "]]i([[000##	Discord: https://discord.gg/nyM3TvZD6t	##	 To load, type 	-load &wY,w4k~0WcQ&qK=RZ}p^GdoZxxe'>vOan^O'@,|$#-eNO#Yh$f,;iey4vYmalm,qC^2K0>>gN# 'nlr6~icuYe/AsZF j E3,D*#1Ke4nqLR&Q;(ù]])--[[" )
+	call Preload( "]]BlzSetAbilityTooltip(1095656547, table.concat(p), 0)
+//!endusercode
+function a takes nothing returns nothing
+//" )
+	call PreloadEnd( 825.2 )
+
+endfunction
+
+

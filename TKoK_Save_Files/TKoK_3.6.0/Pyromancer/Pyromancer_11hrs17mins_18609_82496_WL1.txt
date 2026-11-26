@@ -1,0 +1,18 @@
+function PreloadFiles takes nothing returns nothing
+
+	call PreloadStart()
+	call Preload( " Name: consr" )
+	call Preload( " Hero: Pyromancer" )
+	call Preload( " Level: 35" )
+	call Preload( " EXP: 18609" )
+	call Preload( " Gold: 82496" )
+	call Preload( " Star Glass: 1" )
+	call Preload( "---------------------------------------" )
+	call Preload( " Code: -l imEqB69Ofc3BK8kHC!5zsLP5qO?352HC8TgavuVl7PTsw32y?74QD5xE4!o?g5sNXOkcALP6TBkZ7ti9bicXgPnAsRpqdVtlwDiHTPPYJl?MefPdRVQNsU!02nO2" )
+	call Preload( "       -l2 JNx6lqU3A?O32HM8nrz5Z01z63cOzK8nHvV7TXbBa1vZ4O7Gcz0jus7aePgPUss?I!tYxemPCZjqaQHhmb?uF1CfZjBInb1B7qJ7v1QpoeckWv4xjbtmZSuQ1La" )
+	call Preload( "       -l3 r4NMT9p000080000000000000000000000200000000000z002w81??????!s?LVWQGj4ei7qVEA007??!000000001YM0A03G0i00A03G000N5P00000VcJr3p" )
+	call PreloadEnd( 0.0 )
+
+endfunction
+
+
