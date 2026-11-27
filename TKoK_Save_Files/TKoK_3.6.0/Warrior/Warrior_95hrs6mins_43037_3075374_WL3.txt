@@ -1,0 +1,18 @@
+function PreloadFiles takes nothing returns nothing
+
+	call PreloadStart()
+	call Preload( " Name: consr" )
+	call Preload( " Hero: Warrior" )
+	call Preload( " Level: 54" )
+	call Preload( " EXP: 43037" )
+	call Preload( " Gold: 3075374" )
+	call Preload( " Star Glass: 112" )
+	call Preload( "---------------------------------------" )
+	call Preload( " Code: -l fmcy?fzEk!cG91KfJEfW5OFF9avg6kDMB5mcIHgr0g1DOnPn6JrPRz4x4KxJvjd52wolI2C67dqN61SRdEz3R75AAmtreKKkzns6kkOYv1OyTGnFSyn8uhe0YClz" )
+	call Preload( "       -l2 AN?G9GDnrvofkK2EAniu03ggU7TFqMhklql?o8F!LFPh7RHbzzf785wEVpE?JSWKaK8eCSsO3Ee2qPsfAx5OjazffP2e0c2M5CZqEM3pTP3Gv!FOdGCHX6hOpwL" )
+	call Preload( "       -l3 r66CHSCoFoFow304FoFoz0000000000003z00000000041Uz3YK6t000j80Gto275qwGEem5w1to0039500000000i?zWt000000j00000000N7G00000VI80Y6" )
+	call PreloadEnd( 0.0 )
+
+endfunction
+
+
